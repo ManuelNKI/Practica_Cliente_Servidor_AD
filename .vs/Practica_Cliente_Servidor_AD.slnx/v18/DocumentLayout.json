@@ -1,0 +1,165 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{37C46107-39E9-C1E2-2DC1-83188848C7C7}|Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD.csproj|c:\\proyectos .net\\practica_cliente_servidor_ad\\practica_cliente_servidor_ad\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37C46107-39E9-C1E2-2DC1-83188848C7C7}|Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD.csproj|solutionrelative:practica_cliente_servidor_ad\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37C46107-39E9-C1E2-2DC1-83188848C7C7}|Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD.csproj|c:\\proyectos .net\\practica_cliente_servidor_ad\\practica_cliente_servidor_ad\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37C46107-39E9-C1E2-2DC1-83188848C7C7}|Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD.csproj|solutionrelative:practica_cliente_servidor_ad\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|c:\\proyectos .net\\practica_cliente_servidor_ad\\application\\services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F80C4E72-27A0-12B5-0634-DD5C11CFB0C1}|Application\\Application.csproj|solutionrelative:application\\services\\productoservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37C46107-39E9-C1E2-2DC1-83188848C7C7}|Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD.csproj|c:\\proyectos .net\\practica_cliente_servidor_ad\\practica_cliente_servidor_ad\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{37C46107-39E9-C1E2-2DC1-83188848C7C7}|Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD.csproj|solutionrelative:practica_cliente_servidor_ad\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{37C46107-39E9-C1E2-2DC1-83188848C7C7}|Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD.csproj|c:\\proyectos .net\\practica_cliente_servidor_ad\\practica_cliente_servidor_ad\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{37C46107-39E9-C1E2-2DC1-83188848C7C7}|Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD.csproj|solutionrelative:practica_cliente_servidor_ad\\controllers\\productocontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{ABA3F542-59E7-CDD3-52A7-C71F658301AE}|Infraestructure\\Infraestructure.csproj|c:\\proyectos .net\\practica_cliente_servidor_ad\\infraestructure\\repositories\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{ABA3F542-59E7-CDD3-52A7-C71F658301AE}|Infraestructure\\Infraestructure.csproj|solutionrelative:infraestructure\\repositories\\productorepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\proyectos .net\\practica_cliente_servidor_ad\\domain\\entities\\dtoproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\dtoproductos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\proyectos .net\\practica_cliente_servidor_ad\\domain\\entities\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\entities\\productos.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|c:\\proyectos .net\\practica_cliente_servidor_ad\\domain\\interfaces\\iproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E528BBC3-1C26-8C35-F682-23718816ADCD}|Domain\\Domain.csproj|solutionrelative:domain\\interfaces\\iproducto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 263,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD\\appsettings.json",
+              "RelativeDocumentMoniker": "Practica_Cliente_Servidor_AD\\appsettings.json",
+              "ToolTip": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD\\appsettings.json",
+              "RelativeToolTip": "Practica_Cliente_Servidor_AD\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T22:17:54.92Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "Practica_Cliente_Servidor_AD\\appsettings.Development.json",
+              "ToolTip": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD\\appsettings.Development.json",
+              "RelativeToolTip": "Practica_Cliente_Servidor_AD\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T22:17:53.479Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Practica_Cliente_Servidor_AD\\Properties\\launchSettings.json",
+              "ToolTip": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Practica_Cliente_Servidor_AD\\Properties\\launchSettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-04-14T22:17:45.515Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductoService.cs",
+              "DocumentMoniker": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Application\\Services\\ProductoService.cs",
+              "RelativeDocumentMoniker": "Application\\Services\\ProductoService.cs",
+              "ToolTip": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Application\\Services\\ProductoService.cs",
+              "RelativeToolTip": "Application\\Services\\ProductoService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:36:18.855Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ProductoController.cs",
+              "DocumentMoniker": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD\\Controllers\\ProductoController.cs",
+              "RelativeDocumentMoniker": "Practica_Cliente_Servidor_AD\\Controllers\\ProductoController.cs",
+              "ToolTip": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD\\Controllers\\ProductoController.cs",
+              "RelativeToolTip": "Practica_Cliente_Servidor_AD\\Controllers\\ProductoController.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAASwF4AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:32:14.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ProductoRepository.cs",
+              "DocumentMoniker": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Infraestructure\\Repositories\\ProductoRepository.cs",
+              "RelativeDocumentMoniker": "Infraestructure\\Repositories\\ProductoRepository.cs",
+              "ToolTip": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Infraestructure\\Repositories\\ProductoRepository.cs",
+              "RelativeToolTip": "Infraestructure\\Repositories\\ProductoRepository.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAnwC8AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:28:11.144Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IProducto.cs",
+              "DocumentMoniker": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Interfaces\\IProducto.cs",
+              "RelativeDocumentMoniker": "Domain\\Interfaces\\IProducto.cs",
+              "ToolTip": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Interfaces\\IProducto.cs",
+              "RelativeToolTip": "Domain\\Interfaces\\IProducto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:26:43.677Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DTOProductos.cs",
+              "DocumentMoniker": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Entities\\DTOProductos.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\DTOProductos.cs",
+              "ToolTip": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Entities\\DTOProductos.cs",
+              "RelativeToolTip": "Domain\\Entities\\DTOProductos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:23:29.547Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Productos.cs",
+              "DocumentMoniker": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Entities\\Productos.cs",
+              "RelativeDocumentMoniker": "Domain\\Entities\\Productos.cs",
+              "ToolTip": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Entities\\Productos.cs",
+              "RelativeToolTip": "Domain\\Entities\\Productos.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-02T22:17:51.262Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

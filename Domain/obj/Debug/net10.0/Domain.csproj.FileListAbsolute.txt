@@ -1,0 +1,11 @@
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\bin\Debug\net10.0\Domain.deps.json
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\bin\Debug\net10.0\Domain.dll
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\bin\Debug\net10.0\Domain.pdb
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\obj\Debug\net10.0\Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\obj\Debug\net10.0\Domain.AssemblyInfoInputs.cache
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\obj\Debug\net10.0\Domain.AssemblyInfo.cs
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\obj\Debug\net10.0\Domain.csproj.CoreCompileInputs.cache
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\obj\Debug\net10.0\Domain.dll
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\obj\Debug\net10.0\refint\Domain.dll
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\obj\Debug\net10.0\Domain.pdb
+C:\Proyectos .NET\Practica_Cliente_Servidor_AD\Domain\obj\Debug\net10.0\ref\Domain.dll

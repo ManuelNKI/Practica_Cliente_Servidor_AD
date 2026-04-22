@@ -1,0 +1,6 @@
+@Practica_Cliente_Servidor_AD_HostAddress = http://localhost:5051
+
+GET {{Practica_Cliente_Servidor_AD_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
