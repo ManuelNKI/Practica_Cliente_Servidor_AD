@@ -8,8 +8,9 @@ namespace Domain.Entities
         public string Nombre { get; set; } = "";
         public decimal Precio { get; set; }
         public int Stock { get; set; }
+        public string UrlImagen { get; set; } = "";
 
         [Timestamp]
-        public byte[] Versions { get; set; } = default!;
+        public byte[]? Versions { get; set; }
     }
 }

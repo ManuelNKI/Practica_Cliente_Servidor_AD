@@ -1,6 +1,8 @@
 ﻿using Application.Services;
 using Domain.Entities;
 using Microsoft.AspNetCore.Mvc;
+using Infraestructure.Data;
+using Microsoft.EntityFrameworkCore;
 
 namespace Practica_Cliente_Servidor_AD.Controllers
 {
@@ -9,15 +11,38 @@ namespace Practica_Cliente_Servidor_AD.Controllers
     public class ProductoController : ControllerBase
     {
         private readonly ProductoService _service;
+        private readonly AppDbContext _context;
 
-        public ProductoController(ProductoService service)
+        public ProductoController(ProductoService service, AppDbContext context)
         {
             _service = service;
+            _context = context;
         }
+
+        private async Task<bool> IsValidToken()
+        {
+            var authHeader = Request.Headers["Authorization"].ToString();
+            if (string.IsNullOrEmpty(authHeader) || !authHeader.StartsWith("Bearer "))
+                return false;
+
+            var tokenRecibido = authHeader.Replace("Bearer ", "");
+
+            // Validamos contra la tabla de Tokens que usaste en el AuthController
+            var tokenValido = await _context.Tokens
+                .AnyAsync(t => t.Token == tokenRecibido &&
+                               t.Activo == true &&
+                               t.FechaExpiracion > DateTime.Now);
+
+            return tokenValido;
+        }
+
 
         [HttpGet]
         public async Task<ActionResult<List<DTOProductos>>> GetAll()
         {
+            if (!await IsValidToken())
+                return Unauthorized(new { error = "Token inválido, expirado o no enviado" });
+
             var productos = await _service.GetAllAsync();
             var result = productos.Select(p => new DTOProductos
             {
@@ -25,7 +50,8 @@ namespace Practica_Cliente_Servidor_AD.Controllers
                 Nombre = p.Nombre,
                 Precio = p.Precio,
                 Stock = p.Stock,
-                Versions = Convert.ToBase64String(p.Versions)
+                UrlImagen = p.UrlImagen,
+                Versions = p.Versions == null ? "" : Convert.ToBase64String(p.Versions)
             }).ToList();
 
             return Ok(result);
@@ -41,21 +67,28 @@ namespace Practica_Cliente_Servidor_AD.Controllers
         [HttpGet("{id}")]
         public async Task<ActionResult<DTOProductos>> GetById(int id)
         {
+            if (!await IsValidToken()) return Unauthorized();
             var producto = await _service.GetByIdAsync(id);
+            if (producto == null) return NotFound();
+
             var dto = new DTOProductos
             {
                 Id = producto.Id,
                 Nombre = producto.Nombre,
                 Precio = producto.Precio,
                 Stock = producto.Stock,
-                Versions = Convert.ToBase64String(producto.Versions)
+                UrlImagen = producto.UrlImagen,
+                Versions = producto.Versions == null
+                    ? ""
+                    : Convert.ToBase64String(producto.Versions)
             };
-            return producto == null ? NotFound() : Ok(dto);
+            return Ok(dto);
         }
 
         [HttpPost]
         public async Task<ActionResult<Productos>> Create(Productos producto)
         {
+            if (!await IsValidToken()) return Unauthorized();
             var created = await _service.CreateAsync(producto);
             return CreatedAtAction(nameof(GetById), new { id = created.Id }, created);
         }
@@ -70,6 +103,7 @@ namespace Practica_Cliente_Servidor_AD.Controllers
         [HttpPut("{id}")]
         public async Task<IActionResult> Update(int id, DTOProductos dto)
         {
+            if (!await IsValidToken()) return Unauthorized();
             try
             {
                 byte[] versionBytes = Convert.FromBase64String(dto.Versions);
@@ -80,6 +114,7 @@ namespace Practica_Cliente_Servidor_AD.Controllers
                     Nombre = dto.Nombre,
                     Precio = dto.Precio,
                     Stock = dto.Stock,
+                    UrlImagen = dto.UrlImagen,
                     Versions = versionBytes
                 };
                 await _service.UpdateAsync(id, producto, versionBytes);
@@ -101,6 +136,7 @@ namespace Practica_Cliente_Servidor_AD.Controllers
         [HttpDelete("{id}")]
         public async Task<IActionResult> Delete(int id)
         {
+            if (!await IsValidToken()) return Unauthorized();
             await _service.DeleteAsync(id);
             return NoContent();
         }

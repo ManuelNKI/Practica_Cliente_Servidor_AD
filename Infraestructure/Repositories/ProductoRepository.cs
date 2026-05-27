@@ -44,6 +44,7 @@ namespace Infraestructure.Repositories
             _context.Entry(producto).Property(p => p.Nombre).IsModified = true;
             _context.Entry(producto).Property(p => p.Precio).IsModified = true;
             _context.Entry(producto).Property(p => p.Stock).IsModified = true;
+            _context.Entry(producto).Property(p => p.UrlImagen).IsModified = true;
             _context.Entry(producto).Property(p => p.Versions).OriginalValue = versions;
             await _context.SaveChangesAsync();
         }

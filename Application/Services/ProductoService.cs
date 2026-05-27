@@ -38,6 +38,8 @@ namespace Application.Services
                 throw new ArgumentException("Precio debe ser mayor a 0");
             if (productos.Stock < 0)
                 throw new ArgumentException("El stock no pueder ser negativo");
+            if (!string.IsNullOrEmpty(productos.UrlImagen) && productos.UrlImagen.Length > 2048)
+                throw new ArgumentException("UrlImagen no puede exceder 2048 caracteres");
         }
         public Task DeleteAsync(int id) => _repo.DeleteAsync(id);
     }

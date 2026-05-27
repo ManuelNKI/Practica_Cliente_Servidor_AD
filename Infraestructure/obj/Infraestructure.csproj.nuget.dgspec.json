@@ -1,17 +1,17 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Infraestructure\\Infraestructure.csproj": {}
+    "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Infraestructure\\Infraestructure.csproj": {}
   },
   "projects": {
-    "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Domain.csproj": {
+    "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Domain\\Domain.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Domain.csproj",
+        "projectUniqueName": "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Domain\\Domain.csproj",
         "projectName": "Domain",
-        "projectPath": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Domain.csproj",
+        "projectPath": "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Domain\\Domain.csproj",
         "packagesPath": "C:\\Users\\ramir\\.nuget\\packages\\",
-        "outputPath": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\obj\\",
+        "outputPath": "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Domain\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -66,7 +66,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",
@@ -344,14 +344,14 @@
         }
       }
     },
-    "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Infraestructure\\Infraestructure.csproj": {
+    "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Infraestructure\\Infraestructure.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Infraestructure\\Infraestructure.csproj",
+        "projectUniqueName": "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Infraestructure\\Infraestructure.csproj",
         "projectName": "Infraestructure",
-        "projectPath": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Infraestructure\\Infraestructure.csproj",
+        "projectPath": "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Infraestructure\\Infraestructure.csproj",
         "packagesPath": "C:\\Users\\ramir\\.nuget\\packages\\",
-        "outputPath": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Infraestructure\\obj\\",
+        "outputPath": "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Infraestructure\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
@@ -373,8 +373,8 @@
           "net10.0": {
             "targetAlias": "net10.0",
             "projectReferences": {
-              "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Domain.csproj": {
-                "projectPath": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Domain\\Domain.csproj"
+              "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Domain\\Domain.csproj": {
+                "projectPath": "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Domain\\Domain.csproj"
               }
             }
           }
@@ -422,7 +422,7 @@
               "privateAssets": "all"
             }
           },
-          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.201/PortableRuntimeIdentifierGraph.json",
+          "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.202/PortableRuntimeIdentifierGraph.json",
           "packagesToPrune": {
             "Microsoft.CSharp": "(,4.7.32767]",
             "Microsoft.VisualBasic": "(,10.4.32767]",

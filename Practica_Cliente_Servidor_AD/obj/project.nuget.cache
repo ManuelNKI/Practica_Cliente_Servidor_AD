@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "axEz8soy4Lk=",
+  "dgSpecHash": "l/xJ6EO+78w=",
   "success": true,
-  "projectFilePath": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD.csproj",
+  "projectFilePath": "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD\\Practica_Cliente_Servidor_AD.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ramir\\.nuget\\packages\\azure.core\\1.47.1\\azure.core.1.47.1.nupkg.sha512",
     "C:\\Users\\ramir\\.nuget\\packages\\azure.identity\\1.14.2\\azure.identity.1.14.2.nupkg.sha512",

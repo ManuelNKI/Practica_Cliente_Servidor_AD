@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Practica_Cliente_Servidor_AD")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+c7ea8bdc67d15335cd340ce2ad2f3d40528f3b92")]
 [assembly: System.Reflection.AssemblyProductAttribute("Practica_Cliente_Servidor_AD")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Practica_Cliente_Servidor_AD")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

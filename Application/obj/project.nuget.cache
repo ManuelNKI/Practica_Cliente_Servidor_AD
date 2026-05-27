@@ -1,8 +1,8 @@
 {
   "version": 2,
-  "dgSpecHash": "MzmvAaMlA7c=",
+  "dgSpecHash": "dwMJweTVbes=",
   "success": true,
-  "projectFilePath": "C:\\Proyectos .NET\\Practica_Cliente_Servidor_AD\\Application\\Application.csproj",
+  "projectFilePath": "C:\\Proyectos .NET\\API_Token\\Practica_Cliente_Servidor_AD\\Application\\Application.csproj",
   "expectedPackageFiles": [
     "C:\\Users\\ramir\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.3\\microsoft.entityframeworkcore.10.0.3.nupkg.sha512",
     "C:\\Users\\ramir\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.3\\microsoft.entityframeworkcore.abstractions.10.0.3.nupkg.sha512",

@@ -5,5 +5,6 @@ public class DTOProductos
     public string Nombre { get; set; } = "";
     public decimal Precio { get; set; }
     public int Stock { get; set; }
+    public string UrlImagen { get; set; } = "";
     public string Versions { get; set; } = "";
 }
